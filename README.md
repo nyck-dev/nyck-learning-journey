@@ -2,15 +2,14 @@
 
 # LEARNING JOURNEY
 
-### Learn · Build · Document · Evolve
+### Learn · Build · Document
 
 **A record of my learning process, technical development, certifications and practical work.**  
 
 [Learning paths](#-learning-paths) · [Courses](#-courses) · [Practical Projects](#-practical-projects) · [Structure](#️-repository-structure) · [Status & levels](#️-status--levels) · [Documentation](#-documentation-standards)
 
-</div>
-
 ---
+
 
 ## About this repository
 
@@ -19,7 +18,11 @@ This repository centralizes courses, learning paths, notes, certificates and pra
 
 <br>
 
-> **Guiding principle:** Learning becomes meaningful when I can explain, apply and build with what I studied.  
+> **Guiding principle:** Learning becomes meaningful when I can explain, apply and build with what I studied.
+
+</div>
+
+<br>
 
 ---
 
@@ -30,9 +33,6 @@ Courses are grouped by **knowledge area**, not by platform or difficulty. Platfo
 
 | Area | Focus|
 |---|---|
-| [Programming Fundamentals](#programming-fundamentals) | Logic, algorithms and problem-solving |
-| [Frontend Development](#frontend-development) | HTML, CSS, JavaScript, frameworks and interfaces |
-| [Backend Development](#backend-development) | Server-side development, APIs and integrations |
 | [Fullstack Development](#fullstack-development) | From the interface to the business rules |
 | [English](#english) | Não entender apenas "The book is on the table" |
 
@@ -42,39 +42,16 @@ Courses are grouped by **knowledge area**, not by platform or difficulty. Platfo
 ## 📚 Courses
 > ### What I am studying right now
 
-### Programming Fundamentals
-
-<table><tr>
-<td width="33%" valign="top"><sub><i>No courses added yet</i></sub></td>
-<td width="33%" valign="top"></td><td width="33%" valign="top"></td>
-</tr></table>
-
-### Frontend Development
-
-<table><tr>
-<td width="33%" valign="top"><sub><i>No courses added yet</i></sub></td>
-<td width="33%" valign="top"></td><td width="33%" valign="top"></td>
-</tr></table>
-
-### Backend Development
-
-<table><tr>
-<td width="33%" valign="top"><sub><i>No courses added yet</i></sub></td>
-<td width="33%" valign="top"></td><td width="33%" valign="top"></td>
-</tr></table>
-
 ### Fullstack Development
 
 <table><tr>
 <td width="33%" valign="top"><sub><i>No courses added yet</i></sub></td>
-<td width="33%" valign="top"></td><td width="33%" valign="top"></td>
 </tr></table>
 
 ### English
 
 <table><tr>
 <td width="33%" valign="top"><sub><i>No courses added yet</i></sub></td>
-<td width="33%" valign="top"></td><td width="33%" valign="top"></td>
 </tr></table>
 
 <br>
@@ -85,16 +62,14 @@ Courses are grouped by **knowledge area**, not by platform or difficulty. Platfo
 
 > Projects created during courses or independently to apply, connect and deepen the concepts studied.
 
-
 <table><tr>
 <td width="33%" valign="top"><sub><i>No projects added yet</i></sub></td>
-<td width="33%" valign="top"></td><td width="33%" valign="top"></td>
 </tr></table>
 
+<br>
 
 - **Course project:** developed as part of a course.
 - **Personal project:** proposed and developed independently, based on the knowledge acquired throughout the courses.
-
 
 ---
 
@@ -165,7 +140,5 @@ Each course progress record includes
   <a href="https://www.instagram.com/nks_dev/"><img src="https://img.shields.io/badge/Instagram-%2320232a.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 <sub>Don’t speak the same language? No problem. I want to get to know you anyway!</sub>
-
-
 
 </div>
